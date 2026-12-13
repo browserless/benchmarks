@@ -169,6 +169,14 @@ export const teardown = async (setupResult) => {
 - `puppeteer-core` - Puppeteer without bundled Chromium
 - `dotenv` - Environment variable management
 
+## Related benchmarks
+
+Part of the Browserless benchmarks:
+
+- [browser-benchmark](https://github.com/browserless/browser-benchmark): the code and runs behind [cloudbrowserbenchmark.com](https://cloudbrowserbenchmark.com)
+- [stealth-bench-v2](https://github.com/browserless/stealth-bench-v2): Browser Use's Stealth Bench V2, rerun against Browserless
+- [stealth-browser-fingerprint-benchmark](https://github.com/browserless/stealth-browser-fingerprint-benchmark): the ScrapeOps fingerprint benchmark, rerun against Browserless
+
 ## License
 
 See LICENSE file for details.
